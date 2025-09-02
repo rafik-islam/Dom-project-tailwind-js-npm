@@ -1,0 +1,19 @@
+{
+  "name": "dom-project-tailwind-git",
+  "version": "1.0.0",
+  "description": "Creating DOM project using Tailwindcss and JS helping npm",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "npx tailwindcss -i ./src/input.css -o ./src/output.css --watch "
+  },
+  "repository": {
+    "type": "git",
+    "url": "DOM-project-tailwind-git"
+  },
+  "author": "A R ISLAM",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  }
+}
